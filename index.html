@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160f18" />
+  <title>I'm Sorry · I Miss You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <main>
+    <!-- SECTION 1: HOME -->
+    <section class="hero" id="home">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <div class="grain"></div>
+
+      <nav class="topbar">
+        <a class="wordmark" href="#home">a little something <span>♡</span></a>
+        <a class="nav-link" href="#video">keep going <span>↓</span></a>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> FROM THE HEART <span class="eyebrow-line"></span></p>
+        <div class="heart" aria-hidden="true">♡</div>
+        <h1>I'm sorry.<br><em>I miss you.</em></h1>
+        <p class="intro">
+          I know a few words can't undo everything,<br class="desktop-break">
+          but I hope they can be a start.
+        </p>
+        <div class="message-card">
+          <span class="quote-mark">“</span>
+          <p>
+            I'm sorry for the moments I could have done better,
+            for the words I wish I could take back, and for the times
+            I didn't make you feel as valued as you are.
+          </p>
+          <p class="message-last">You have been on my mind. More than you know.</p>
+        </div>
+        <a class="scroll-cue" href="#video">
+          <span class="scroll-icon"><span></span></span>
+          <span>There's one more thing</span>
+        </a>
+      </div>
+      <div class="side-note">A MESSAGE, JUST FOR YOU</div>
+    </section>
+
+    <!-- SECTION 2: VIDEO -->
+    <section class="video-section" id="video">
+      <div class="video-wrap">
+        <p class="eyebrow"><span class="eyebrow-line"></span> WHEN YOU'RE READY <span class="eyebrow-line"></span></p>
+        <h2>Some things are<br><em>better shown than said.</em></h2>
+        <p class="video-subtitle">Our First chat when we meet again.</p>
+
+        <div class="video-frame" id="videoFrame">
+          <!-- Replace "your-video.mp4" with your video's filename.
+               Keep the video in this same folder, or paste its relative path. -->
+          <video id="myVideo" controls playsinline preload="metadata" poster="">
+            <source src="nav.mp4" type="video/mp4" />
+            Your browser does not support HTML video.
+          </video>
+          <div class="video-placeholder" id="videoPlaceholder">
+            <div class="play-symbol">▶</div>
+            <p>Your video will live here</p>
+            <span>Replace <b>your-video.mp4</b> with your video file</span>
+          </div>
+        </div>
+
+        <p class="closing-line">I just wanted you to know, I have watched this video 1000s of times <span>♡</span></p>
+        <a class="back-link" href="#home">↑ &nbsp; back to the beginning</a>
+      </div>
+      <div class="footer-mark">WITH SINCERITY <span>·</span> ♡</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
